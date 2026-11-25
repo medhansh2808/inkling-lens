@@ -1,0 +1,9 @@
+.env
+.env.*
+.venv/
+.leaderboard
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.safetensors
